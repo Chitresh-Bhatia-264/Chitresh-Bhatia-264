@@ -180,6 +180,20 @@ flowchart LR
 
 <br/>
 
+## 🎯 Core Focus Areas
+
+- Designing production **LLM & RAG pipelines**
+- Building **Agentic AI** & multi-step workflows
+- Applied **Computer Vision**, **Deep Learning**, and **MLOps**
+
+<br/>
+
+## 🤝 Open to Collaborate
+
+Always excited to collaborate on open-source **AI/ML engineering**, **RAG systems**, and **full-stack AI products**.
+
+<br/>
+
 ## 💌 Let's Connect
 
 Always happy to chat about AI agents, applied ML and research collabs. Come say hi! 🫶
